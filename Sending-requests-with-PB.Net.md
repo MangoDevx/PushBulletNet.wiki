@@ -20,6 +20,8 @@ await client.PushAsync("NotificationTitle", "NotificationContent", "target devic
 await client.PushAsync("Wrapper test", "This request will work!", device.Iden);
 ```
 ***
-Sending x
+Creating a new PB chat
 ----
-WIP
+```cs
+await client.CreateChatAsync("targetEmail");
+```
