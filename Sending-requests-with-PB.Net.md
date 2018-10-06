@@ -1,4 +1,4 @@
-How to send push notifications:
+Sending a push notification
 ----
 To send a push notification, we need to make a `PushRequest`
 After [establishing your client](https://github.com/Adomix/PushBulletNet/wiki/Establishing-a-client-&-the-returned-information) we may safely begin to do so.
@@ -22,6 +22,7 @@ await client.PushAsync("Wrapper test", "This request will work!", device.Iden);
 ***
 Creating a new PB chat
 ----
+Creating a new chat is extremely easy. Just call the async method and pass the receiver's email.
 ```cs
 await client.CreateChatAsync("targetEmail");
 ```
