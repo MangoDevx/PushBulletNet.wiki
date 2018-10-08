@@ -8,6 +8,7 @@ Making the PushRequest is fairly simple.
 For example, I will be using the first device made by Samsung I have registered.
 
 See: [How to get your devices](https://github.com/Adomix/PushBulletNet/wiki/Establishing-a-client-&-the-returned-information)
+
 **_If the string comparison does not work for you (it broke on me) do Manufacturer == ""_**
 ```cs
 var device = devices.FirstOrDefault(x => x.Manufacturer.Equals("Samsung", StringComparison.OrdinalIgnoreCase));
