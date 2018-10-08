@@ -20,9 +20,28 @@ await client.PushAsync("NotificationTitle", "NotificationContent", "target devic
 await client.PushAsync("Wrapper test", "This request will work!", device.Iden);
 ```
 ***
-Creating a new PB chat
+Creating a new device
 ----
-Creating a new chat is extremely easy. Just call the async method and pass the receiver's email.
+Creating a new device is a bit more complex than sending a notification.
+First, we must create a new instance of `NewDeviceModel` and pass that to our method.
 ```cs
-await client.CreateChatAsync("targetEmail");
+var newModel = new NewDeviceModel()
+{
+    AppVersion = 0, //	Version of the Pushbullet application installed on the device
+    HasSms = "true", // true if the devices has SMS capability, currently only true for type="android" devices
+    Icon = "false", // Icon to use for this device, can be an arbitrary string. Commonly used values are: "desktop", "browser", "website", "laptop", "tablet", "phone", "watch", "system"
+    Manufacturer = "Example", // Manufacturer of the device
+    Model = "Example", // Model of the device
+    Nickname = "Example", // Name to use when displaying the device
+    Token = "example" // Platform-specific push token. If you are making your own device, leave this blank and you can listen for events on the Realtime Event Stream.
+};
 ```
+Note that all these options are actually optional.
+Now, we need to pass this model into our method.
+```cs
+await client.CreateDeviceAsync(newModel);
+```
+That is it, you are done!
+***
+WIP
+----
