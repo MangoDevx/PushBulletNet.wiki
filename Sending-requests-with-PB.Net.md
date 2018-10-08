@@ -29,10 +29,10 @@ var newModel = new NewDeviceModel()
 {
     AppVersion = 0, //	Version of the Pushbullet application installed on the device
     HasSms = "true", // true if the devices has SMS capability, currently only true for type="android" devices
-    Icon = "false", // Icon to use for this device, can be an arbitrary string. Commonly used values are: "desktop", "browser", "website", "laptop", "tablet", "phone", "watch", "system"
-    Manufacturer = "Example", // Manufacturer of the device
-    Model = "Example", // Model of the device
-    Nickname = "Example", // Name to use when displaying the device
+    Icon = "Phone", // Icon to use for this device, can be an arbitrary string. Commonly used values are: "desktop", "browser", "website", "laptop", "tablet", "phone", "watch", "system"
+    Manufacturer = "Samsung", // Manufacturer of the device
+    Model = "Galaxy S 100", // Model of the device
+    Nickname = "GF Phone", // Name to use when displaying the device
     Token = "example" // Platform-specific push token. If you are making your own device, leave this blank and you can listen for events on the Realtime Event Stream.
 };
 ```
