@@ -26,6 +26,7 @@ Creating a new device
 ----
 Creating a new device is a bit more complex than sending a notification.
 First, we must create a new instance of `NewDeviceModel` and pass that to our method.
+
 **WARNING: Do not make a blank device. If you do LINQ will not working on finding a device. You would have to use the "==" operator on a property of devices. Ex: devices.FirstOrDefault(x => x.Nickname == "DONTDOTHIS");**
 ```cs
 var newModel = new NewDeviceModel()
