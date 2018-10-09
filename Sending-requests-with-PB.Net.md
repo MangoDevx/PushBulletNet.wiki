@@ -9,7 +9,7 @@ For example, I will be using the first device made by Samsung I have registered.
 
 See: [How to get your devices](https://github.com/Adomix/PushBulletNet/wiki/Establishing-a-client-&-the-returned-information)
 
-**_If the string comparison does not work for you (it broke on me) do Manufacturer == ""_**
+**LINQ not working past FirstOrDefault()? See my warning on creating a new device**
 ```cs
 var device = devices.FirstOrDefault(x => x.Manufacturer.Equals("Samsung", StringComparison.OrdinalIgnoreCase));
 ```
@@ -26,6 +26,7 @@ Creating a new device
 ----
 Creating a new device is a bit more complex than sending a notification.
 First, we must create a new instance of `NewDeviceModel` and pass that to our method.
+**WARNING: Do not make a blank device. If you do LINQ will not working on finding a device. You would have to use the "==" operator on a property of devices. Ex: devices.FirstOrDefault(x => x.Nickname == "DONTDOTHIS");**
 ```cs
 var newModel = new NewDeviceModel()
 {
